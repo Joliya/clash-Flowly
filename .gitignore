@@ -1,0 +1,9 @@
+node_modules/
+dist/
+resources/bin/
+resources/geodata/
+*.dmg
+*.pkg
+release/
+.DS_Store
+*.md
